@@ -1,0 +1,11 @@
+[package]
+name = "tock"
+version = "0.1.0"
+edition = "2021"
+
+[lib]
+name = "tock"
+path = "tock.rs"
+crate-type = ["staticlib"]
+
+[dependencies]

@@ -1,0 +1,11 @@
+[package]
+name = "tick"
+version = "0.1.0"
+edition = "2021"
+
+[lib]
+name = "tick"
+path = "tick.rs"
+crate-type = ["staticlib"]
+
+[dependencies]

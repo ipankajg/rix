@@ -1,0 +1,11 @@
+[workspace]
+members = ["kernel", "apps/kcalc", "apps/hello", "apps/crash", "apps/calc", "apps/shell", "apps/tick", "apps/tock"]
+resolver = "2"
+
+[profile.dev]
+panic = "abort"
+
+[profile.release]
+panic = "abort"
+opt-level = 2
+lto = true

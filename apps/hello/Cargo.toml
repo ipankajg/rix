@@ -1,0 +1,10 @@
+[package]
+name = "hello"
+version = "1.0.0"
+edition = "2021"
+
+[lib]
+path = "hello.rs"
+crate-type = ["staticlib"]
+
+[dependencies]

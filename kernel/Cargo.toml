@@ -1,0 +1,10 @@
+[package]
+name = "rix-kernel"
+version = "1.0.0"
+edition = "2021"
+
+[lib]
+path = "kernel.rs"
+crate-type = ["staticlib"]
+
+[dependencies]

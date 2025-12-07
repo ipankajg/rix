@@ -1,0 +1,10 @@
+[package]
+name = "shell"
+version = "1.0.0"
+edition = "2021"
+
+[lib]
+path = "shell.rs"
+crate-type = ["staticlib"]
+
+[dependencies]

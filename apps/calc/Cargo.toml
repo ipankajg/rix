@@ -1,0 +1,10 @@
+[package]
+name = "calc"
+version = "1.0.0"
+edition = "2021"
+
+[lib]
+path = "calc.rs"
+crate-type = ["staticlib"]
+
+[dependencies]

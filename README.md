@@ -4,6 +4,10 @@
 
 Rix is a minimalist 64-bit operating system written from scratch in Rust and x86-64 assembly. It boots directly without GRUB or any other bootloader, switching from real mode to 64-bit long mode entirely on its own. This is a memory-safe OS, leveraging Rust's ownership system to prevent entire classes of bugs.
 
+<p align="center">
+  <img src="Rix_Screenshot.png" alt="Rix Screenshot" width="700"/>
+</p>
+
 ## Features
 
 - **Self-contained bootloader**: No GRUB or external bootloader needed

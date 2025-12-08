@@ -1,4 +1,4 @@
-//! UC - User Mode Calculator for RIX
+//! UC - User Mode Calculator for Rix
 //!
 //! A simple calculator that runs in user mode (ring 3) using syscalls.
 //! Supports +, -, *, /, %, and parentheses.

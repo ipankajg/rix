@@ -1,4 +1,4 @@
-# RIX - Rust Intelligentia UniX - Build System
+# Rix - Rust Intelligentia UniX - Build System
 # Minimal x64 Operating System in Rust
 
 # Use rustup's nightly toolchain
@@ -156,7 +156,7 @@ $(OS_IMAGE): $(STAGE1_BIN) $(STAGE2_BIN) $(KERNEL_BIN) $(APP_TABLE)
 	dd if=$(KERNEL_BIN) of=$@ bs=512 seek=5 conv=notrunc 2>/dev/null
 	# App table at sector 8197 (after 4MB kernel space)
 	dd if=$(APP_TABLE) of=$@ bs=512 seek=8197 conv=notrunc 2>/dev/null
-	@echo "✓ RIX image created successfully!"
+	@echo "✓ Rix image created successfully!"
 
 # Run in QEMU
 run: $(OS_IMAGE)

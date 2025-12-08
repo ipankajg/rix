@@ -33,7 +33,7 @@ fn print_prompt() {
 
 pub fn run() -> ! {
     vga::set_color(vga::Color::LightCyan, vga::Color::Black);
-    vga::print("\n=== RIX Shell ===\n");
+    vga::print("\n=== Rix Shell ===\n");
     vga::set_color(vga::Color::LightGray, vga::Color::Black);
     vga::print("Type 'help' for available commands.\n");
     vga::set_color(vga::Color::Yellow, vga::Color::Black);

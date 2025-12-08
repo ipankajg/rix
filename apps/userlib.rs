@@ -1,4 +1,4 @@
-//! RIX User Library - Common syscall wrappers for user mode applications
+//! Rix User Library - Common syscall wrappers for user mode applications
 
 #![allow(dead_code)]
 

@@ -1,8 +1,8 @@
-# RIX - A Minimal x64 Operating System
+# Rix - A Minimal x64 Operating System
 
 > *Created by Intelligentia Artificialis, guided by Homo Sapiens!*
 
-RIX is a minimalist 64-bit operating system written from scratch in Rust and x86-64 assembly. It boots directly without GRUB or any other bootloader, switching from real mode to 64-bit long mode entirely on its own. This is a memory-safe OS, leveraging Rust's ownership system to prevent entire classes of bugs.
+Rix is a minimalist 64-bit operating system written from scratch in Rust and x86-64 assembly. It boots directly without GRUB or any other bootloader, switching from real mode to 64-bit long mode entirely on its own. This is a memory-safe OS, leveraging Rust's ownership system to prevent entire classes of bugs.
 
 ## Features
 
@@ -26,7 +26,7 @@ RIX is a minimalist 64-bit operating system written from scratch in Rust and x86
 
 ### Dual Shell Design
 
-RIX includes two shells:
+Rix includes two shells:
 
 | Shell | Mode | File | Description |
 |-------|------|------|-------------|
@@ -60,7 +60,7 @@ loop {
 
 ### Two Types of Applications
 
-RIX supports two types of applications:
+Rix supports two types of applications:
 
 | Type | Execution Mode | Output Method | Example |
 |------|---------------|---------------|---------|
@@ -476,7 +476,7 @@ Each user process has its own page tables providing isolated virtual address spa
 
 ### Page Table Architecture
 
-RIX uses x86-64 4-level paging with per-process page tables:
+Rix uses x86-64 4-level paging with per-process page tables:
 
 ```
 PML4 (Page Map Level 4)
@@ -695,11 +695,11 @@ This is free and unencumbered software released into the public domain.
 
 ---
 
-# Contributing to RIX
+# Contributing to Rix
 
 ## Code Philosophy
 
-RIX is designed as an educational operating system with emphasis on clarity, safety, and maintainability. When contributing code or using AI tools to generate code, please adhere to these principles.
+Rix is designed as an educational operating system with emphasis on clarity, safety, and maintainability. When contributing code or using AI tools to generate code, please adhere to these principles.
 
 ## Language Preferences
 
@@ -944,12 +944,12 @@ Good prompt:
 - Validate all inputs
 - Be simple and easy to understand
 - Include doc comments
-- Follow RIX coding standards"
+- Follow Rix coding standards"
 ```
 
 ## Future Considerations
 
-As RIX evolves, keep in mind:
+As Rix evolves, keep in mind:
 
 - **Heap allocation**: Plan for adding the alloc crate
 - **Async/await**: Consider async I/O for future features

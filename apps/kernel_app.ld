@@ -1,4 +1,4 @@
-/* Linker script for RIX kernel apps (non-usermode) */
+/* Linker script for Rix kernel apps (non-usermode) */
 /* These run in ring 0 and are loaded at 0x400000 */
 
 ENTRY(_start)

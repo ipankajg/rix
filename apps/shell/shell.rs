@@ -1,4 +1,4 @@
-//! RIX User Shell - A shell running in user mode (ring 3)
+//! Rix User Shell - A shell running in user mode (ring 3)
 //!
 //! This shell provides the same functionality as the kernel shell but runs
 //! in user mode. If it crashes, the kernel will automatically restart it.
@@ -873,7 +873,7 @@ fn print_banner() {
     print("\n");
 
     set_color(COLOR_WHITE, COLOR_BLACK);
-    print("RIX - A minimal x64 Operating System in Rust\n");
+    print("Rix - A minimal x64 Operating System in Rust\n");
     set_color(COLOR_DARK_GRAY, COLOR_BLACK);
     print("Created by ");
     set_color(COLOR_YELLOW, COLOR_BLACK);

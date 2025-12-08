@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Build app table for RIX
+Build app table for Rix
 Creates an app table with headers and concatenated app binaries
 """
 

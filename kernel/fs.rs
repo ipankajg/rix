@@ -258,7 +258,7 @@ pub fn init() {
         // Create some default files
         create_file(
             "/readme.txt",
-            "Welcome to RIX!\nType 'help' for commands.\n",
+            "Welcome to Rix!\nType 'help' for commands.\n",
         );
         create_file("/hello.txt", "Hello, World!\n");
         create_dir("/home");

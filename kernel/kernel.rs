@@ -42,7 +42,7 @@ pub extern "C" fn kernel_main() -> ! {
     vga::print("\n");
 
     vga::set_color(vga::Color::White, vga::Color::Black);
-    vga::print("RIX - A minimal x64 Operating System in Rust\n");
+    vga::print("Rix - A minimal x64 Operating System in Rust\n");
     vga::set_color(vga::Color::DarkGray, vga::Color::Black);
     vga::print("Created by ");
     vga::set_color(vga::Color::Cyan, vga::Color::Black);

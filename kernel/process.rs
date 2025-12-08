@@ -1,4 +1,4 @@
-// Process management for RIX
+// Process management for Rix
 //
 // Each process has:
 // - A unique PID

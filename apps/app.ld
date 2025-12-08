@@ -1,4 +1,4 @@
-/* Linker script for RIX apps */
+/* Linker script for Rix apps */
 /* Ensures all sections are properly laid out for flat binary */
 
 ENTRY(_start)

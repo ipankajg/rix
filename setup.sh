@@ -1,10 +1,10 @@
 #!/bin/bash
-# Setup script for RIX - Rust Intelligentia UniX
+# Setup script for Rix - Rust Intelligentia UniX
 # Run this once to install dependencies, then use 'make' to build
 
 set -e
 
-echo "🦀 Setting up RIX..."
+echo "🦀 Setting up Rix..."
 echo ""
 
 # Check for required tools

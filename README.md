@@ -1,4 +1,4 @@
-# Rix - A Minimal x64 Operating System
+# <img src="Rix_Mascot.png" alt="Rix" width="48" height="48" align="left"/> Rix - A Minimal x64 Operating System
 
 > *Created by Intelligentia Artificialis, guided by Homo Sapiens!*
 
